@@ -1,0 +1,2347 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&family=Lobster&display=swap');
+
+@font-face {
+    font-family: Breamcatcher;
+    src: url(../fonts/breamcatcher\ rg.otf);
+}
+
+* {
+    box-sizing: border-box;
+  }
+
+body {
+    margin: 0 auto;
+    padding: 0;
+    width: 1920px;
+    background-color: #F5F5DC;
+    font-family: "Livvic", sans-serif;
+    font-size: 20px;
+    color: #2e2e2e;
+  }
+  
+h1 {
+    font-family: "Lobster", sans-serif;
+    font-size: 80px;
+    color:#008080;
+    line-height: 55px;
+}
+
+h2 {
+    font-family: Breamcatcher;
+    font-size: 36px;
+    color:#2E2E2E;
+}
+
+/*Nav Bar*/
+
+#menuToggle {
+    display: none;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    width: 1920px;
+    margin: 0 auto;
+    padding: 50px 143px 24px 118px;
+}
+
+.logo {
+    width: 277.68px;
+    height: 69px;
+    
+}
+
+.search, .user {
+    margin-top: 35px;
+}
+
+.search {
+    width: 439px;
+    height: 36px;
+    border-radius: 12px;
+    margin-left: 473px;
+    margin-right: 37px;
+}
+
+.searchicon {
+    display: none;
+}
+
+.user {
+    width: 25.86px;
+    height: 30px;
+    background-image: url(../images/icons/user.svg);
+    background-size: cover;
+    transition: background-image 0.3s ease-in-out;
+}
+
+.user:hover {
+    width: 25.86px;
+    height: 30px;
+    background-image: url(../images/icons/user_hover.svg);
+}
+
+.navigation {
+    width: 1920px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    background: #FF7F50;
+}
+
+.navbar {
+    margin: 0 auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 113px;
+}
+
+.navlink, .dropdown li {
+    list-style: none;
+}
+
+.dropdown {
+    position: absolute;
+    text-align: center;
+    width: 180px;
+    padding: 0;
+    margin: 0px -20px; 
+    line-height: 50px;
+    background: #F5F5DC;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: none;
+}
+
+.dropdown li a {
+    text-decoration: none;
+    font-family: "Livvic", sans-serif;
+    color: #2e2e2e; 
+    width: 180px;
+    font-size: 15px;
+}
+
+.dropdown li a:hover {
+    color:#F5F5DC;
+}
+
+.dropdown li:hover {
+    margin: 0;
+    background-color: #008080;
+    border-radius: 12px;
+    width: 180px;
+    color:#F5F5DC;
+    text-align: center;
+}
+
+.navlink a {
+    text-decoration: none;
+    font-family: Breamcatcher;
+    font-size: 25px;
+    color: #F5F5DC;
+}
+
+.nav {
+    display: flex;
+}
+
+.arrow1 {
+    position: relative;
+    line-height: 20px;
+    right: -5px;
+    transform: rotate(0deg);
+    transition: 0.3s ease-in-out all;
+}
+
+.navlink:hover .arrow1 {
+    transform: rotate(180deg);
+    line-height: 20px;
+}
+
+
+.navlink a:hover {
+    color: #2e2e2e;
+    position: relative;
+}
+
+.navlink:hover .dropdown {
+    display: block;
+}
+
+
+
+/*Footer*/
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 1920px;
+    margin-top: 80px;
+    background-color: #FF7F50;
+    color: #F5F5DC;
+}
+
+footer p {
+    font-family: "Cabin", sans-serif;
+    font-size: 24px;
+    text-align: center;
+    font-weight: bold;
+    padding-top: 20px;
+}
+
+.content {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 250px;
+    padding-right: 50px;
+}
+
+#horizontalline {
+    display: flex;
+    justify-content: center;
+    width: 800px;
+    color: #EAC603;
+}
+
+.ftitle {
+    font-family: "Lobster", sans-serif;
+    font-size: 30px;
+}
+
+footer li {
+    list-style: none;
+    font-family: "Livvic", sans-serif;
+    font-size: 24px;
+}
+
+footer li a {
+    text-decoration: none;
+    line-height: 50px;
+    color: #F5F5DC;
+}
+
+footer li a:hover {
+    color: #B26143;
+}
+
+.help {
+    text-align: left;
+}
+
+.aboutus {
+    text-align: center;
+    padding-right: 100px;
+}
+
+.contactinfo {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+
+.socials {
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+#facebook {
+    width: 36.74px;
+    height: 36.55px;
+    background-image: url(../images/icons/facebook.svg);
+    background-size: cover;
+    transition: background-image 0.3s ease-in-out;
+}
+
+#facebook:hover {
+    width: 36.74px;
+    height: 36.55px;
+    background-image: url(../images/icons/facebook_hover.svg);
+    background-size: cover;
+}
+
+#instagram {
+    width: 36.16px;
+    height: 36.16px;
+    background-image: url(../images/icons/instagram.svg);
+    background-size: cover;
+    transition: background-image 0.3s ease-in-out;
+}
+
+#instagram:hover {
+    width: 36.16px;
+    height: 36.16px;
+    background-image: url(../images/icons/instagram_hover.svg);
+    background-size: cover;
+}
+
+#twitter {
+    width: 36.16px;
+    height: 29.59px;
+    background-image: url(../images/icons/twitter.svg);
+    background-size: cover;
+    transition: background-image 0.3s ease-in-out;
+}
+
+#twitter:hover {
+    width: 36.16px;
+    height: 29.59px;
+    background-image: url(../images/icons/twitter_hover.svg);
+    background-size: cover;
+}
+
+#copy {
+    font-family: "Livvic", sans-serif;
+    font-size: 20px;
+    font-weight: normal;
+    padding: 0;
+}
+
+
+
+
+/*Home Page Styling Starts Here:*/
+/*Home Page: Hero Section*/
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.caption {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 80px;
+    padding-bottom: 100px;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    background-image: url(../images/InsideOut2_Hero.png);
+    width: 1920px;
+    height: 918.67px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.caption {
+    display: flex;
+    flex-direction: column;
+}
+
+.caption h1 {
+    margin-bottom: 40px;
+}
+
+.caption p {
+    color: #2e2e2e;
+    margin-left: 8px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    width: 814px;
+    font-size:35px;
+}
+
+.carousel {
+    display: flex;
+    align-items: center;
+    padding-right: 45px;
+}
+
+.book {
+    display: flex;
+    gap: 20px;
+}
+
+.book a {
+    text-decoration: none;
+    margin-left: 8px;
+    color: #FF7F50;
+    font-family: "Lobster", sans-serif;
+    font-size: 30px;
+}
+
+.book a:hover {
+    color: #B26143;
+}
+
+.chevright {
+    font-size: 20px;
+}
+
+.chevright a {
+    color: #FF7F50;
+}
+
+.slide {
+    font-size: 45px;
+    color: #008080;
+}
+
+.slide:hover {
+    color: #0F5555;
+}
+
+.breadcrumb {
+    width: 154.67px;
+    height: 26.67px;
+}
+
+
+
+/*Home Page: Section 1 and 3*/
+.membership {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    gap: 200px;
+}
+
+.right h1 {
+    width: 650px;
+}
+
+.left, .right {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+}
+
+.left h1, .right h1 {
+    font-size: 64px;
+    margin-bottom: 10px;
+}
+
+.sub {
+    font-family: "Cabin", sans-serif;
+    font-size: 28px;
+    color:#2e2e2e;
+    line-height: 23px;
+    margin-bottom: 10px;
+}
+
+.sub2 {
+    line-height: 30px;
+}
+
+.sectp {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+
+.cta4 {
+    display:none;
+}
+
+.cta3 a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    font-weight: 500;
+    color: #FF7F50;
+}
+
+.cta3 a:hover {
+    color: #B26143;
+}
+
+.sect {
+    width: 595.04px;
+    height: 489.11px;
+    margin-top: 50px;
+    border-radius: 12px;
+}
+
+.border1 {
+    box-shadow: -30px -35px 0 2px #EAC603;
+}
+
+.border2 {
+    box-shadow: 30px -35px 0 2px #EAC603;
+}
+
+
+/*Home Page: Section 4*/
+.events {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 100px;
+    gap: 50px;
+}
+
+.events h1 {
+    text-align: center;
+    line-height: 0;
+    margin-bottom: 31px;
+}
+
+.eventpics {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 31px;
+    background-image: url(../images/FilmBackground2.jpg);
+    width: 1920px;
+    height: 358px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.poster2 {
+    display: block;
+    width: 362.15px;
+    height: 258.43px;
+    transition: .5s ease;
+    backface-visibility: hidden;
+}
+
+.poster1:hover .poster2 {
+    opacity: 0.3;
+}
+
+
+
+
+/*Movies Page Styling Starts Here:*/
+/*Movies Page: Section 1*/
+
+.section1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 50px
+}
+
+.section1 h1 {
+    text-align: center;
+}
+
+.poster {
+    display: block;
+    width:315.85px;
+    height: 473.78px;
+    border-radius: 12px;
+    opacity: 1;
+    transition: .5s ease;
+    backface-visibility: hidden;
+}
+
+.poster1 {
+    position: relative;
+}
+
+.overlay {
+    transition: .5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    text-align: center;
+    width: 180px;
+}
+
+.poster1:hover .poster {
+    opacity: 0.3;
+}
+
+.poster1:hover .overlay {
+    opacity: 1;
+}
+  
+.text a {
+    text-decoration: none;
+    font-family: "Lobster", sans-serif;
+    color: #F5F5DC;
+    font-size: 24px;
+    text-align: center;
+    background: #FF7F50;
+    padding: 16px 32px;
+    border-radius: 12px;
+}
+
+.text a:hover {
+    color: #2E2E2E;
+}
+
+.foryou {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 31px;
+    background-image: url(../images/FilmBackground.jpg);
+    width: 1920px;
+    height: 662px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+
+/*Movies Page: Section 2*/
+.section2 {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+.top {
+    display: flex;
+    margin-left: 400px;
+}
+
+.top h1 {
+    text-align: center;
+}
+
+.options {
+    display: flex;
+    margin-top: 80px;
+    padding-left: 150px;
+    gap: 20px;
+}
+
+.options li, .option li {
+    list-style: none;
+}
+
+.option a {
+    text-decoration: none;
+    color: #2e2e2e;
+}
+
+.option a:hover {
+    color: #FF7F50;
+ }
+
+.filter {
+    display: flex;
+}
+
+.filter a:hover {
+    position: relative;
+}
+
+.filter:hover .filterdropdown {
+    display: block;
+}
+
+.filterdropdown {
+    position: absolute;
+    width: 220px;
+    margin-top: 40px;
+    margin-left: -100px;
+    padding: 15px 12px 15px 15px; 
+    line-height: 45px;
+    text-align: right;
+    background-color: #F5F5DC;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px 0 #2e2e2e;
+    display: none;
+}
+
+ .filterdropdown a {
+    font-size: 20px;
+ }
+
+.filterdropdown a:hover {
+    border-bottom: 2px solid #FF7F50;
+}
+
+.font {
+    font-family: "Cabin", sans-serif;
+    font-size: 24px;
+}
+
+.filter:hover .arrow2 {
+    position: relative;
+    line-height: 20px;
+    right: -5px;
+    transform: rotate(0deg);
+    transition: 0.3s ease-in-out all;
+}
+
+.filter:hover .arrow2 {
+    transform: rotate(180deg);
+    line-height: 20px;
+}
+
+
+
+
+/*Movies Page: Section 3*/
+.section3 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.movie1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 27px;
+    width: 600px;
+    background-color: #C8B44D;
+    border-radius: 20px;
+    box-shadow: inset 0 2px 8px 0 #2e2e2e;
+}
+
+.ticket {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../images/Ticket.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 551.09px;
+    height: 267.97px;
+    gap: 15px;
+}
+
+.movieposter {
+    width: 152px;
+    height: 220px;
+    border-radius: 12px;
+}
+
+.adjust {
+    margin-right: 10px;
+}
+
+.movieinfo {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 20px;
+}
+
+.movieinfo h2 {
+    line-height: 40px;
+}
+
+.movieinfo h2, .showtimes h2 {
+    font-size: 36px;
+    font-weight: normal;
+    text-align: left;
+    margin-bottom: 0;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.info p {
+    font-family: "Cabin", sans-serif;
+    font-size: 20px;
+    text-align: left;
+    margin-top: 10px;
+}
+
+.border {
+    border: 1px solid #B26143;
+    border-radius: 5px;
+    padding: 2px 4px;
+}
+
+.cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 140px;
+    height: 31px;
+    background-color: #008080;
+    border-radius: 5px;
+    transition: all .2s;
+}
+
+.cta:hover {
+    background-color: transparent;
+}
+
+.cta a {
+    text-decoration: none;
+    font-family: "Cabin", sans-serif;
+    font-size: 18px;
+    color: #F5F5DC;
+}
+
+.cta a:hover {
+    color:#008080;
+}
+
+.fa-play {
+    font-size: 15px;
+}
+
+.fa-play a {    
+    color:#F5F5DC;
+}
+
+.showtimes {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    margin-left: 20px;
+}
+
+.showtimes h2 {
+    margin-top: 40px;
+    margin-left: 40px;
+    line-height: 10px;
+}
+
+.showtimings, .time {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.time {
+    list-style: none;
+}
+
+.time li {
+    display: flex;
+    align-items: center;
+    padding: 2px 5px;
+    background-color: #F5F5DC;
+    border-radius: 5px;
+    transition: all .2s;
+    margin-right: 25px;
+    margin-bottom: 15px;
+}
+
+.time li:hover {
+    background-color: #008080;
+}
+
+.time a {
+    text-decoration: none;
+    font-size: 24px;
+    color: #2E2E2E;
+}
+
+.time a:hover {
+    color:#F5F5DC;
+}
+
+.button3 {
+    display: flex;
+    justify-content: center;
+    margin-top: -15px;
+    margin-bottom: 30px;
+    line-height: 0;
+    transition: all .2s;
+}
+
+.button3 a, .load a{
+    text-decoration: none;
+    font-family: "Cabin", sans-serif;
+    color: #008080;
+}
+.button3 a {
+    font-size: 24px;
+}
+
+.button3 a:hover {
+    color:#0F5555;
+}
+
+.load a {
+    font-size: 30px;
+}
+
+.load a:hover {
+    color: #0F5555;
+}
+
+.load {
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.fa-chevron-down a {
+    font-size: 12px;
+    color: #008080;
+}
+
+
+
+
+/*Seat Page Styling Starts Here:*/
+/*Seat Page: Section 1*/
+
+.choose {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.choose h1 {
+    margin: 100px 0 40px 200px;
+}
+
+.middle {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 630px;
+}
+
+.description h2, #datetime h2 {
+    font-size: 64px;
+    font-weight: normal;
+    color: #008080;
+    line-height: 0;
+}
+
+.description h2 {
+    margin-top: 50px;
+}
+
+.description span {
+    color: #FF7F50;
+}
+
+.description p {
+    font-size: 20px;
+    width: 509px;
+    margin-top: 0;
+}
+
+#movieabout {
+    font-family: "Cabin", sans-serif;
+    font-size: 24px;
+    line-height: 0;
+    margin-top: 5px;
+}
+
+#ticketbg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../images/Ticket2.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 600px;
+    height: 295.38px;
+}
+
+.text2 {
+    display: flex;
+    gap: 20px;
+    width: 200px;
+    font-size: 15px;
+}
+
+.cta2 a, .text2 a {
+    text-decoration: none;
+    font-family: "Lobster", sans-serif;
+}
+
+.text2 a {
+    color: #B26143;
+    padding: 5px 8px;
+    font-size: 22px;
+}
+
+.cta2 a {
+    color: #FF7F50;
+}
+
+.text2 a:hover {
+    color: #F5F5DC;
+    background-color: #FF7F50;
+    border-radius: 12px;
+}
+
+.cta2 a:hover {
+    color: #B26143;
+}
+
+.cright {
+    padding-top: 5px;
+    font-size: 15px;
+}
+
+.cright1 {
+    font-size: 12px;
+}
+
+.cright a {
+    color: #FF7F50;
+}
+
+.seatings {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#datetime {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: right;
+}
+
+#datetime p {
+    font-family: "Cabin", sans-serif;
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 0;
+    line-height: 0;
+}
+
+.word {
+    text-align: center;
+    font-size: 24px;
+    line-height: 0;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.seats {
+    display: flex;
+    justify-content: center;
+    padding-right: 25px;
+}
+
+.col1, .col2 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.col1 {
+    width: 225px;
+}
+
+.col2 {
+    width: 300px;
+}
+
+.col1 li, .col2 li {
+    display: flex;
+    align-items: center;
+    transition: all .2s;
+    margin-right: 5px;
+    margin-bottom: 15px;
+    list-style: none;
+}
+
+.fa-couch {
+    color: #2E2E2E;
+    font-size: 30px;
+}
+
+.reserved {
+    color: #C8B44D;
+}
+
+.fa-couch:hover {
+    color: #C8B44D;
+}
+
+.key {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-size: 20px;
+    line-height: 0;
+}
+
+.key p {
+    line-height: 10px;
+    margin: 10px;
+}
+
+.keyicon {
+    width: 15px;
+}
+
+.checkout {
+    margin-top: 30px;
+}
+
+.checkout, .view, .text2 {
+    text-align: center;
+}
+
+.checkout a, .view a, .text2 a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkout a, .view a {
+    font-size: 40px;
+}
+
+.movietrailer {
+    display: block;
+    width: 482px;
+    height: 271px;
+    border-radius: 12px;
+    transition: .5s ease;
+    backface-visibility: hidden;
+}
+
+.movietrailer1 {
+    position: relative;
+}
+
+.movietrailer1:hover .movietrailer {
+    opacity: 0.3;
+}
+
+.movietrailer1:hover .overlay {
+    opacity: 1;
+}
+
+
+
+/*Responsive Styling Starts Here:*/
+
+@media (max-width: 390px) {
+
+    body {
+        width: 390px;
+        font-size: 15px;
+      }
+      
+    h1 {
+        font-size: 25px;
+        line-height: 15px;
+    }
+    
+    h2 {
+        font-size: 18px;
+    }
+    
+    /*Nav Bar*/
+
+        
+    #menuToggle{
+        display: block;
+        background: #F5F5DC;
+        font-weight: bold;
+        text-transform: uppercase;
+        font-family: sans-serif;
+        font-size: 12px;
+        color: #008080; 
+        border-radius: 12px;
+        border-color: #008080;
+        margin-left: 12px;
+    }
+
+    .active {
+        display: block;
+    }
+ 
+    .header {
+        display: flex;
+        justify-content: center;
+        width: 390px;
+        margin: 0 auto;
+        padding: 50px 143px 10px 118px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    
+    .logo {
+        width: 158.23px;
+        height: 39px;
+    }
+    
+    .searchicon, .user {
+        margin-top: 15px;
+    }
+    
+    .search {
+        display:none;
+    }
+
+    .searchicon {
+        display: block;
+        width: 20px;
+        height: 20px;
+        background-image: url(../images/icons/MagnifyingGlass.svg);
+        background-size: cover;
+        transition: background-image 0.3s ease-in-out;
+    }
+
+    .searchicon:hover {
+        display: block !important;
+        width: 20px;
+        height: 20px;
+        background-image: url(../images/icons/MagnifyingGlass_hover.svg);
+    }
+    
+    .user {
+        width: 17.24px;
+        height: 20px;
+        margin-left: 10px;
+    }
+    
+    .user:hover {
+        width: 17.24px;
+        height: 20px;
+        margin-left: 10px;
+    }
+    
+    .navigation {
+        width: 390px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        font-size: 20px;
+        background: #FF7F50;
+    }
+    
+    .navbar {
+        padding-left: 20px;
+        padding-right: 20px;
+        flex-wrap: wrap;
+        text-align: right;
+    }
+    
+    .nav-links {
+        display: none;
+        width: 100%;
+    }
+    
+    .navlink, .dropdown li {
+        list-style: none;
+    }
+    
+    .dropdown {
+        position: absolute;
+        text-align: center;
+        width: 180px;
+        padding: 0;
+        margin: 0px -20px; 
+        line-height: 50px;
+        background: #F5F5DC;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        display: none;
+    }
+    
+    .dropdown li a {
+        text-decoration: none;
+        font-family: "Livvic", sans-serif;
+        color: #2e2e2e; 
+        width: 180px;
+        font-size: 10px;
+    }
+    
+    .dropdown li a:hover {
+        color:#F5F5DC;
+    }
+    
+    .dropdown li:hover {
+        margin: 0;
+        background-color: #008080;
+        border-radius: 12px;
+        width: 180px;
+        color:#F5F5DC;
+        text-align: center;
+    }
+    
+    .navlink a {
+        text-decoration: none;
+        font-family: Breamcatcher;
+        font-size: 20px;
+        color: #F5F5DC;
+    }
+    
+    .nav {
+        display: flex;
+    }
+    
+    .arrow1 {
+        position: relative;
+        line-height: 20px;
+        right: -5px;
+        transform: rotate(0deg);
+        transition: 0.3s ease-in-out all;
+    }
+    
+    .navlink:hover .arrow1 {
+        transform: rotate(180deg);
+        line-height: 20px;
+    }
+    
+    
+    .navlink a:hover {
+        color: #2e2e2e;
+        position: relative;
+    }
+    
+    .navlink:hover .dropdown {
+        display: block;
+    }
+    
+    
+    
+    /*Footer*/
+    footer {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 390px;
+        margin-top: 20px;
+        background-color: #FF7F50;
+        color: #F5F5DC;
+    }
+    
+    footer p {
+        font-family: "Cabin", sans-serif;
+        font-size: 14px;
+        text-align: center;
+        font-weight: bold;
+        padding-top: 10px;
+    }
+    
+    .content {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        padding-right: 50px;
+    }
+    
+    #horizontalline {
+        display: flex;
+        justify-content: center;
+        width: 300px;
+        color: #EAC603;
+    }
+    
+    .ftitle {
+        font-family: "Lobster", sans-serif;
+        font-size: 15px;
+    }
+    
+    footer li {
+        list-style: none;
+        font-family: "Livvic", sans-serif;
+        font-size: 12px;
+    }
+    
+    footer li a {
+        text-decoration: none;
+        line-height: 10px;
+        color: #F5F5DC;
+    }
+    
+    footer li a:hover {
+        color: #B26143;
+    }
+    
+    .help {
+        text-align: left;
+        margin-right: 0;
+        padding-right: 0;
+    }
+
+    .aboutus {
+        padding-right: 10px;
+    }
+    
+    .contactinfo {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    .socials {
+        display: flex;
+        justify-content:flex-start;
+        align-items: center;
+        gap: 10px;
+        margin-left: 22px;
+    }
+    
+    #facebook {
+        width: 13.07px;
+        height: 13px;
+        background-image: url(../images/icons/facebook.svg);
+        background-size: cover;
+        transition: background-image 0.3s ease-in-out;
+    }
+    
+    #facebook:hover {
+        width: 13.07px;
+        height: 13px;
+        background-image: url(../images/icons/facebook_hover.svg);
+        background-size: cover;
+    }
+    
+    #instagram {
+        width: 12.86px;
+        height: 12.86px;
+        background-image: url(../images/icons/instagram.svg);
+        background-size: cover;
+        transition: background-image 0.3s ease-in-out;
+    }
+    
+    #instagram:hover {
+        width: 12.86px;
+        height: 12.86px;
+        background-image: url(../images/icons/instagram_hover.svg);
+        background-size: cover;
+    }
+    
+    #twitter {
+        width: 12.86px;
+        height: 10.52px;
+        background-image: url(../images/icons/twitter.svg);
+        background-size: cover;
+        transition: background-image 0.3s ease-in-out;
+    }
+    
+    #twitter:hover {
+        width: 12.86px;
+        height: 10.52px;
+        background-image: url(../images/icons/twitter_hover.svg);
+        background-size: cover;
+    }
+    
+    #copy {
+        font-family: "Livvic", sans-serif;
+        font-size: 10px;
+        font-weight: normal;
+        padding: 0;
+    }
+
+
+/*Home Page Styling Starts Here:*/
+/*Home Page: Hero Section*/
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.caption {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 10px;
+    padding-bottom: 20px;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    background-image: url(../images/InsideOut2_Hero.png);
+    width: 390px;
+    height: 186.6px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.caption {
+    display: flex;
+    flex-direction: column;
+}
+
+.caption h1 {
+    margin-bottom: 10px;
+}
+
+.caption p {
+    display: none;
+}
+
+.carousel {
+    display: flex;
+    align-items: center;
+    padding-right: 20px;
+}
+
+.book {
+    margin-top: 5px;
+    display: flex;
+    gap: 20px;
+}
+
+.book a {
+    text-decoration: none;
+    color: #FF7F50;
+    font-family: "Cabin", sans-serif;
+    font-size: 14px;
+}
+
+.book a:hover {
+    color: #B26143;
+}
+
+.chevright {
+    font-size: 12px;
+}
+
+.chevright a {
+    color: #FF7F50;
+}
+
+.slide {
+    font-size: 25px;
+    color: #0F5555;
+}
+
+.slide:hover {
+    color: #008080;
+}
+
+.breadcrumb {
+    margin-top: 10px;
+    width: 46.4px;
+    height: 8px;
+}
+
+
+
+/*Home Page: Section 1 and 3*/
+.membership {
+    width: 390px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    gap: 2px;
+}
+
+.left, .right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 390px;
+}
+
+.left h1, .right h1 {
+    font-size: 25px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.right h1 {
+    padding-right: 265px;
+}
+
+.right p {
+    padding-left: 70px;
+}
+
+.sub {
+    font-family: "Cabin", sans-serif;
+    font-size: 14px;
+    color:#2e2e2e;
+    text-align: center;
+    line-height: 13px;
+    margin-bottom: 10px;
+}
+
+.sub2 {
+    text-align: center;
+    width: 300px;
+}
+
+.sectp {
+    display: none;
+}
+
+.cta3 a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    margin-left: 150px;
+    margin-bottom: 10px;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #FF7F50;
+}
+
+.cta3 a:hover {
+    color: #B26143;
+}
+
+.sect {
+    width: 266.18px;
+    height: 219.26px;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+.border1 {
+    box-shadow: -15px -17px 0 2px #EAC603;
+}
+
+.border2 {
+    box-shadow: 15px -17px 0 2px #EAC603;
+}
+
+
+/*Home Page: Section 4*/
+.events {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 5px;
+    margin-bottom: 50px;
+    gap: 5px;
+}
+
+.events h1 {
+    text-align: center;
+    line-height: 0;
+    margin-bottom: 20px;
+}
+
+.eventpics {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-image: url(../images/FilmBackground2.jpg);
+    width: 390px;
+    height: 153.75px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.poster2 {
+    display: block;
+    width: 155.53px;
+    height: 110.98px;
+    gap: 40px;
+    transition: .5s ease;
+    backface-visibility: hidden;
+}
+
+.poster1:hover .poster2 {
+    opacity: 0.3;
+}
+
+
+
+
+/*Movies Page Styling Starts Here:*/
+/*Movies Page: Section 1*/
+
+.section1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 40px;
+}
+
+.section1 h1 {
+    text-align: center;
+}
+
+.poster {
+    display: block;
+    width:160.1px;
+    height:240.15px;
+    border-radius: 12px;
+    opacity: 1;
+    transition: .5s ease;
+    backface-visibility: hidden;
+}
+
+.poster1 {
+    position: relative;
+}
+
+.overlay {
+    transition: .5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    text-align: center;
+    width: 80px;
+}
+
+.poster1:hover .poster {
+    opacity: 0.3;
+}
+
+.poster1:hover .overlay {
+    opacity: 1;
+}
+  
+.text a {
+    text-decoration: none;
+    font-family: "Lobster", sans-serif;
+    color: #F5F5DC;
+    font-size: 10px;
+    text-align: center;
+    background: #FF7F50;
+    padding: 8px 8px;
+    border-radius: 5px;
+}
+
+.text a:hover {
+    color: #2E2E2E;
+}
+
+.foryou {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 31px;
+    background-image: url(../images/FilmBackground.jpg);
+    width: 390px;
+    height: 326px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+
+/*Movies Page: Section 2*/
+.section2 {
+    width: 390px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.top {
+    display: flex;
+    justify-content: center;
+}
+
+.top h1 {
+    text-align: center;
+    font-size: 20px;
+    width: 175px;
+    line-height: normal;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 0;;
+    margin-top: 20px;
+    padding: 0;
+    margin-left: 10px;
+    margin-right: 350px;
+}
+
+.options li, .option li {
+    list-style: none;
+}
+
+.option1 {
+    width: 100px;
+}
+
+.option a {
+    font-size: 12px;
+    width: auto;
+    text-decoration: none;
+    color: #2e2e2e;
+}
+
+.option a:hover {
+    color: #FF7F50;
+ }
+
+.filter {
+    display: flex;
+}
+
+.filter a:hover {
+    position: relative;
+}
+
+.filter:hover .filterdropdown {
+    display: block;
+}
+
+.filterdropdown {
+    position: absolute;
+    width: 137px;
+    margin-top: 40px;
+    margin-left: -100px;
+    padding: 15px 12px 15px 15px; 
+    line-height: 20px;
+    text-align: right;
+    background-color: #F5F5DC;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px 0 #2e2e2e;
+    display: none;
+}
+
+ .filterdropdown a {
+    font-size: 12px;
+ }
+
+.filterdropdown a:hover {
+    border-bottom: 2px solid #FF7F50;
+}
+
+.font {
+    font-family: "Cabin", sans-serif;
+    font-size: 18px;
+}
+
+.filter:hover .arrow2 {
+    position: relative;
+    line-height: 20px;
+    right: -5px;
+    transform: rotate(0deg);
+    transition: 0.3s ease-in-out all;
+}
+
+.filter:hover .arrow2 {
+    transform: rotate(180deg);
+    line-height: 20px;
+}
+
+
+
+
+/*Movies Page: Section 3*/
+.section3 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.movie1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 15px;
+    width: 163px;
+    background-color: #C8B44D;
+    border-radius: 12px;
+    box-shadow: inset 0 2px 8px 0 #2e2e2e;
+}
+
+.ticket {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../images/Ticket.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width:149.71px;
+    height: 72.8px;
+    gap: 10px;
+}
+
+.movieposter {
+    width: 41.29px;
+    height: 59.77px;
+    border-radius: 4px;
+}
+
+.adjust {
+    margin-right: 5px;
+}
+
+.movieinfo {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 10px;
+}
+
+.movieinfo h2 {
+    line-height: 10px;
+}
+
+.movieinfo h2, .showtimes h2 {
+    font-size: 10px;
+    font-weight: normal;
+    text-align: left;
+    margin-bottom: 0;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.info p {
+    font-family: "Cabin", sans-serif;
+    font-size: 5px;
+    text-align: left;
+    margin-top: 3px;
+}
+
+.border {
+    border: .5px solid #B26143;
+    border-radius: 2px;
+    padding: 2px 2px;
+}
+
+.cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 8px;
+    background-color: #008080;
+    border-radius: 2px;
+    transition: all .2s;
+}
+
+.cta:hover {
+    background-color: transparent;
+}
+
+.cta a {
+    text-decoration: none;
+    font-family: "Cabin", sans-serif;
+    font-size: 5px;
+    color: #F5F5DC;
+}
+
+.cta a:hover {
+    color:#008080;
+}
+
+.fa-play {
+    font-size: 3px;
+}
+
+.fa-play a {    
+    color:#F5F5DC;
+}
+
+.showtimes {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    margin-left: 10px;
+}
+
+.showtimes h2 {
+    margin-top: 10px;
+    margin-left: 42px;
+    line-height: 0px;
+}
+
+.showtimings {
+    width: 196px;
+    margin-left: 0;
+    padding-left: 0;
+    margin-right: 30px;
+}
+
+.showtimings, .time {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.time {
+    list-style: none;
+}
+
+.time li {
+    display: flex;
+    align-items: center;
+    padding: 1px 2px;
+    background-color: #F5F5DC;
+    border-radius: 3px;
+    transition: all .2s;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+.time li:hover {
+    background-color: #008080;
+}
+
+.time a {
+    text-decoration: none;
+    font-size: 7px;
+    color: #2E2E2E;
+}
+
+.time a:hover {
+    color:#F5F5DC;
+}
+
+.button3 {
+    display: flex;
+    justify-content: center;
+    margin-top: -15px;
+    margin-bottom: 10px;
+    line-height: 0;
+    transition: all .2s;
+}
+
+.button3 a, .load a{
+    text-decoration: none;
+    font-family: "Cabin", sans-serif;
+    color: #008080;
+}
+.button3 a {
+    font-size: 10px;
+}
+
+.button3 a:hover {
+    color:#0F5555;
+}
+
+.load a {
+    font-size: 10px;
+}
+
+.load a:hover {
+    color: #0F5555;
+}
+
+.load {
+    display: flex;
+    margin-top: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.fa-chevron-down a {
+    font-size: 12px;
+    color: #008080;
+}
+
+
+
+/*Seat Page Styling Starts Here:*/
+/*Seat Page: Section 1*/
+
+.choose {
+    width: 390px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.choose h1 {
+   text-align: center;
+   width: 180px;
+   margin-left: 120px;
+   font-size: 30px;
+   margin-top: 50px;
+}
+
+.middle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 390px;
+}
+
+.description h2, #datetime h2 {
+    font-size: 24px;
+    font-weight: normal;
+    color: #008080;
+    line-height: 0;
+}
+
+.description h2 {
+    margin-top: 20px;
+}
+
+.description span {
+    color: #FF7F50;
+}
+
+.description p {
+    display: none;
+}
+
+#movieabout {
+    display: block;
+    font-size: 10px;
+    line-height: 0;
+    margin-top: 2px;
+}
+
+#ticketbg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../images/Ticket2.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-left: 25px;
+    width: 349px;
+    height: 171.82px;
+}
+
+.row {
+    margin-left: 35px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.text2 {
+    display: flex;
+    gap: 20px;
+    width: 150px;
+    font-size: 12px;
+}
+
+.cta2 {
+    margin-bottom: 30px;
+}
+
+.cta2 a, .text2 a {
+    text-decoration: none;
+    font-family: "Lobster", sans-serif;
+}
+
+.text2 a {
+    color: #B26143;
+    padding: 3px 5px;
+    font-size: 12px;
+}
+
+.cta2 a {
+    color: #FF7F50;
+}
+
+.text2 a:hover {
+    color: #F5F5DC;
+    background-color: #FF7F50;
+    border-radius: 5px;
+}
+
+.cta2 a:hover {
+    color: #B26143;
+}
+
+.cright {
+    padding-top: 5px;
+    font-size: 12px;
+}
+
+.cright1 {
+    font-size: 12px;
+}
+
+.cright a {
+    color: #FF7F50;
+}
+
+.seatings {
+    display: flex;
+    width: 390px;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#datetime {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: right;
+    margin-right: 20px;
+}
+
+#datetime p {
+    font-family: "Cabin", sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 0;
+    line-height: 0;
+}
+
+.screen {
+    width: 313.61px;
+    height: 17.09px;
+    margin-left: 45px;
+}
+
+.word {
+    text-align: center;
+    font-size: 15px;
+    line-height: 0;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.seats {
+    display: flex;
+    justify-content: center;
+    padding-right: 25px;
+}
+
+.col1, .col2 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.col1 {
+    width: 120px;
+}
+
+.col2 {
+    width: 150px;
+}
+
+.col1 li, .col2 li {
+    display: flex;
+    align-items: center;
+    transition: all .2s;
+    margin-right: 4px;
+    margin-bottom: 5px;
+    list-style: none;
+}
+
+.fa-couch {
+    color: #2E2E2E;
+    font-size: 9.58px;
+}
+
+.reserved {
+    color: #C8B44D;
+}
+
+.fa-couch:hover {
+    color: #C8B44D;
+}
+
+.key {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-size: 10px;
+    line-height: 0;
+    margin-right: 20px;
+}
+
+.key p {
+    line-height: 10px;
+    margin: 10px;
+}
+
+.keyicon {
+    width: 10px;
+    height: 10px;
+}
+
+.checkout {
+    margin-top: 30px;
+}
+
+.checkout, .view, .text2 {
+    text-align: center;
+}
+
+.checkout a, .view a, .text2 a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkout a, .view a {
+    font-size: 20px;
+}
+
+.movietrailer {
+    display: block;
+    width: 287px;
+    height: 162px;
+    border-radius: 12px;
+    transition: .5s ease;
+    backface-visibility: hidden;
+}
+
+.movietrailer1 {
+    position: relative;
+}
+
+.movietrailer1:hover .movietrailer {
+    opacity: 0.3;
+}
+
+.movietrailer1:hover .overlay {
+    opacity: 1;
+}
+
+
+}
